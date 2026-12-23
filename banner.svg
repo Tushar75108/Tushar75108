@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="198" viewBox="0 0 960 198">
+<defs>
+<linearGradient id="bg"><stop stop-color="#0D1117"/><stop offset=".5" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#00F5D4"/><stop offset="1" stop-color="#7B2CBF"/></linearGradient>
+<g id="nodes" fill="none" stroke="url(#edge)" stroke-width="2">
+<path d="M-5 32H42L109 99H163M-5 99H109M-5 166H42L109 99"/>
+<g fill="#0D1117" stroke="#00F5D4"><circle cx="42" cy="32" r="5"/><circle cx="42" cy="166" r="5"/><circle cx="109" cy="99" r="8"/></g><circle cx="163" cy="99" r="4" fill="#B993FF"/></g>
+</defs>
+<rect width="960" height="198" rx="16" fill="url(#bg)"/>
+<use href="#nodes"/><use href="#nodes" transform="translate(960 0) scale(-1 1)"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="480" y="52" font-size="16" font-weight="700" letter-spacing="3" fill="#00F5D4">PRODUCT  /  CONSULTING  /  ARCHITECTURE</text>
+<text x="480" y="117" font-size="55" font-weight="700" fill="#F0F6FC">Tushar Raj Sharma</text>
+<text x="480" y="158" font-size="22" fill="#C9D1D9">B.Tech Computer Science  ·  MBA studies in progress</text>
+</g></svg>
